@@ -1,0 +1,1070 @@
+[
+  {
+    "ordinal": 1,
+    "name": "__swprintf_l",
+    "rva": "0x47fe80",
+    "forwarder": null
+  },
+  {
+    "ordinal": 2,
+    "name": "__vswprintf_l",
+    "rva": "0x47fee0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 3,
+    "name": "_fprintf_l",
+    "rva": "0x47ff30",
+    "forwarder": null
+  },
+  {
+    "ordinal": 4,
+    "name": "_fprintf_p",
+    "rva": "0x47ff80",
+    "forwarder": null
+  },
+  {
+    "ordinal": 5,
+    "name": "_fprintf_p_l",
+    "rva": "0x47ffd0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 6,
+    "name": "_fprintf_s_l",
+    "rva": "0x480020",
+    "forwarder": null
+  },
+  {
+    "ordinal": 7,
+    "name": "_fscanf_l",
+    "rva": "0x480070",
+    "forwarder": null
+  },
+  {
+    "ordinal": 8,
+    "name": "_fscanf_s_l",
+    "rva": "0x4800c0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 9,
+    "name": "_fwprintf_l",
+    "rva": "0x480110",
+    "forwarder": null
+  },
+  {
+    "ordinal": 10,
+    "name": "_fwprintf_p",
+    "rva": "0x480160",
+    "forwarder": null
+  },
+  {
+    "ordinal": 11,
+    "name": "_fwprintf_p_l",
+    "rva": "0x4801b0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 12,
+    "name": "_fwprintf_s_l",
+    "rva": "0x480200",
+    "forwarder": null
+  },
+  {
+    "ordinal": 13,
+    "name": "_fwscanf_l",
+    "rva": "0x480250",
+    "forwarder": null
+  },
+  {
+    "ordinal": 14,
+    "name": "_fwscanf_s_l",
+    "rva": "0x4802a0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 15,
+    "name": "_printf_l",
+    "rva": "0x4802f0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 16,
+    "name": "_printf_p",
+    "rva": "0x480350",
+    "forwarder": null
+  },
+  {
+    "ordinal": 17,
+    "name": "_printf_p_l",
+    "rva": "0x4803b0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 18,
+    "name": "_printf_s_l",
+    "rva": "0x480410",
+    "forwarder": null
+  },
+  {
+    "ordinal": 19,
+    "name": "_scanf_l",
+    "rva": "0x480470",
+    "forwarder": null
+  },
+  {
+    "ordinal": 20,
+    "name": "_scanf_s_l",
+    "rva": "0x4804c0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 21,
+    "name": "_scprintf",
+    "rva": "0xb7cc0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 22,
+    "name": "_scprintf_l",
+    "rva": "0x480520",
+    "forwarder": null
+  },
+  {
+    "ordinal": 23,
+    "name": "_scprintf_p",
+    "rva": "0x480580",
+    "forwarder": null
+  },
+  {
+    "ordinal": 24,
+    "name": "_scprintf_p_l",
+    "rva": "0x4805e0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 25,
+    "name": "_scwprintf",
+    "rva": "0x480640",
+    "forwarder": null
+  },
+  {
+    "ordinal": 26,
+    "name": "_scwprintf_l",
+    "rva": "0x4806a0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 27,
+    "name": "_scwprintf_p",
+    "rva": "0x480700",
+    "forwarder": null
+  },
+  {
+    "ordinal": 28,
+    "name": "_scwprintf_p_l",
+    "rva": "0x480760",
+    "forwarder": null
+  },
+  {
+    "ordinal": 29,
+    "name": "_snprintf",
+    "rva": "0x4807c0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 30,
+    "name": "_snprintf_c",
+    "rva": "0x480820",
+    "forwarder": null
+  },
+  {
+    "ordinal": 31,
+    "name": "_snprintf_c_l",
+    "rva": "0x480880",
+    "forwarder": null
+  },
+  {
+    "ordinal": 32,
+    "name": "_snprintf_l",
+    "rva": "0x4808e0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 33,
+    "name": "_snprintf_s",
+    "rva": "0x480940",
+    "forwarder": null
+  },
+  {
+    "ordinal": 34,
+    "name": "_snprintf_s_l",
+    "rva": "0x4809b0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 35,
+    "name": "_snscanf",
+    "rva": "0x480a10",
+    "forwarder": null
+  },
+  {
+    "ordinal": 36,
+    "name": "_snscanf_l",
+    "rva": "0x480a60",
+    "forwarder": null
+  },
+  {
+    "ordinal": 37,
+    "name": "_snscanf_s",
+    "rva": "0x480ab0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 38,
+    "name": "_snscanf_s_l",
+    "rva": "0x480b10",
+    "forwarder": null
+  },
+  {
+    "ordinal": 39,
+    "name": "_snwprintf",
+    "rva": "0x480b70",
+    "forwarder": null
+  },
+  {
+    "ordinal": 40,
+    "name": "_snwprintf_l",
+    "rva": "0x480bd0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 41,
+    "name": "_snwprintf_s",
+    "rva": "0x480c30",
+    "forwarder": null
+  },
+  {
+    "ordinal": 42,
+    "name": "_snwprintf_s_l",
+    "rva": "0x480ca0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 43,
+    "name": "_snwscanf",
+    "rva": "0x480d00",
+    "forwarder": null
+  },
+  {
+    "ordinal": 44,
+    "name": "_snwscanf_l",
+    "rva": "0x480d50",
+    "forwarder": null
+  },
+  {
+    "ordinal": 45,
+    "name": "_snwscanf_s",
+    "rva": "0x480da0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 46,
+    "name": "_snwscanf_s_l",
+    "rva": "0x480e00",
+    "forwarder": null
+  },
+  {
+    "ordinal": 47,
+    "name": "_sprintf_l",
+    "rva": "0x480e60",
+    "forwarder": null
+  },
+  {
+    "ordinal": 48,
+    "name": "_sprintf_p",
+    "rva": "0x480ec0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 49,
+    "name": "_sprintf_p_l",
+    "rva": "0x480f20",
+    "forwarder": null
+  },
+  {
+    "ordinal": 50,
+    "name": "_sprintf_s_l",
+    "rva": "0x480f80",
+    "forwarder": null
+  },
+  {
+    "ordinal": 51,
+    "name": "_sscanf_l",
+    "rva": "0x480fe0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 52,
+    "name": "_sscanf_s_l",
+    "rva": "0x481030",
+    "forwarder": null
+  },
+  {
+    "ordinal": 53,
+    "name": "_swprintf",
+    "rva": "0x481090",
+    "forwarder": null
+  },
+  {
+    "ordinal": 54,
+    "name": "_swprintf_c",
+    "rva": "0x4810f0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 55,
+    "name": "_swprintf_c_l",
+    "rva": "0x481150",
+    "forwarder": null
+  },
+  {
+    "ordinal": 56,
+    "name": "_swprintf_l",
+    "rva": "0x481150",
+    "forwarder": null
+  },
+  {
+    "ordinal": 57,
+    "name": "_swprintf_p",
+    "rva": "0x4811b0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 58,
+    "name": "_swprintf_p_l",
+    "rva": "0x481210",
+    "forwarder": null
+  },
+  {
+    "ordinal": 59,
+    "name": "_swprintf_s_l",
+    "rva": "0x481270",
+    "forwarder": null
+  },
+  {
+    "ordinal": 60,
+    "name": "_swscanf_l",
+    "rva": "0x4812d0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 61,
+    "name": "_swscanf_s_l",
+    "rva": "0x481320",
+    "forwarder": null
+  },
+  {
+    "ordinal": 62,
+    "name": "_vfprintf_l",
+    "rva": "0x2b2120",
+    "forwarder": null
+  },
+  {
+    "ordinal": 63,
+    "name": "_vfprintf_p",
+    "rva": "0x481380",
+    "forwarder": null
+  },
+  {
+    "ordinal": 64,
+    "name": "_vfprintf_p_l",
+    "rva": "0x4813d0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 65,
+    "name": "_vfprintf_s_l",
+    "rva": "0x481410",
+    "forwarder": null
+  },
+  {
+    "ordinal": 66,
+    "name": "_vfscanf_l",
+    "rva": "0x481450",
+    "forwarder": null
+  },
+  {
+    "ordinal": 67,
+    "name": "_vfscanf_s_l",
+    "rva": "0x481490",
+    "forwarder": null
+  },
+  {
+    "ordinal": 68,
+    "name": "_vfwprintf_l",
+    "rva": "0x4814d0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 69,
+    "name": "_vfwprintf_p",
+    "rva": "0x481510",
+    "forwarder": null
+  },
+  {
+    "ordinal": 70,
+    "name": "_vfwprintf_p_l",
+    "rva": "0x481560",
+    "forwarder": null
+  },
+  {
+    "ordinal": 71,
+    "name": "_vfwprintf_s_l",
+    "rva": "0x4815a0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 72,
+    "name": "_vfwscanf_l",
+    "rva": "0x4815e0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 73,
+    "name": "_vfwscanf_s_l",
+    "rva": "0x481620",
+    "forwarder": null
+  },
+  {
+    "ordinal": 74,
+    "name": "_vprintf_l",
+    "rva": "0x481660",
+    "forwarder": null
+  },
+  {
+    "ordinal": 75,
+    "name": "_vprintf_p",
+    "rva": "0x4816b0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 76,
+    "name": "_vprintf_p_l",
+    "rva": "0x481700",
+    "forwarder": null
+  },
+  {
+    "ordinal": 77,
+    "name": "_vprintf_s_l",
+    "rva": "0x481750",
+    "forwarder": null
+  },
+  {
+    "ordinal": 78,
+    "name": "_vscanf_l",
+    "rva": "0x4817a0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 79,
+    "name": "_vscanf_s_l",
+    "rva": "0x4817e0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 80,
+    "name": "_vscprintf",
+    "rva": "0x481830",
+    "forwarder": null
+  },
+  {
+    "ordinal": 81,
+    "name": "_vscprintf_l",
+    "rva": "0xb7c60",
+    "forwarder": null
+  },
+  {
+    "ordinal": 82,
+    "name": "_vscprintf_p",
+    "rva": "0x481880",
+    "forwarder": null
+  },
+  {
+    "ordinal": 83,
+    "name": "_vscprintf_p_l",
+    "rva": "0x4818d0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 84,
+    "name": "_vscwprintf",
+    "rva": "0x481930",
+    "forwarder": null
+  },
+  {
+    "ordinal": 85,
+    "name": "_vscwprintf_l",
+    "rva": "0x481980",
+    "forwarder": null
+  },
+  {
+    "ordinal": 86,
+    "name": "_vscwprintf_p",
+    "rva": "0x4819e0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 87,
+    "name": "_vscwprintf_p_l",
+    "rva": "0x481a30",
+    "forwarder": null
+  },
+  {
+    "ordinal": 88,
+    "name": "_vsnprintf",
+    "rva": "0x3d62d0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 89,
+    "name": "_vsnprintf_c",
+    "rva": "0x481a90",
+    "forwarder": null
+  },
+  {
+    "ordinal": 90,
+    "name": "_vsnprintf_c_l",
+    "rva": "0x481ae0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 91,
+    "name": "_vsnprintf_l",
+    "rva": "0x3d6270",
+    "forwarder": null
+  },
+  {
+    "ordinal": 92,
+    "name": "_vsnprintf_s",
+    "rva": "0x481b30",
+    "forwarder": null
+  },
+  {
+    "ordinal": 93,
+    "name": "_vsnprintf_s_l",
+    "rva": "0x481b90",
+    "forwarder": null
+  },
+  {
+    "ordinal": 94,
+    "name": "_vsnwprintf",
+    "rva": "0x481bf0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 95,
+    "name": "_vsnwprintf_l",
+    "rva": "0x481c40",
+    "forwarder": null
+  },
+  {
+    "ordinal": 96,
+    "name": "_vsnwprintf_s",
+    "rva": "0x481ca0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 97,
+    "name": "_vsnwprintf_s_l",
+    "rva": "0x481d00",
+    "forwarder": null
+  },
+  {
+    "ordinal": 98,
+    "name": "_vsnwscanf_l",
+    "rva": "0x481d60",
+    "forwarder": null
+  },
+  {
+    "ordinal": 99,
+    "name": "_vsnwscanf_s_l",
+    "rva": "0x481db0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 100,
+    "name": "_vsprintf_l",
+    "rva": "0x481e00",
+    "forwarder": null
+  },
+  {
+    "ordinal": 101,
+    "name": "_vsprintf_p",
+    "rva": "0x481e50",
+    "forwarder": null
+  },
+  {
+    "ordinal": 102,
+    "name": "_vsprintf_p_l",
+    "rva": "0x481ea0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 103,
+    "name": "_vsprintf_s_l",
+    "rva": "0x9c9a0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 104,
+    "name": "_vsscanf_l",
+    "rva": "0x13710",
+    "forwarder": null
+  },
+  {
+    "ordinal": 105,
+    "name": "_vsscanf_s_l",
+    "rva": "0x96f90",
+    "forwarder": null
+  },
+  {
+    "ordinal": 106,
+    "name": "_vswprintf",
+    "rva": "0x481ef0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 107,
+    "name": "_vswprintf_c",
+    "rva": "0x481f50",
+    "forwarder": null
+  },
+  {
+    "ordinal": 108,
+    "name": "_vswprintf_c_l",
+    "rva": "0x481fa0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 109,
+    "name": "_vswprintf_l",
+    "rva": "0x481fa0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 110,
+    "name": "_vswprintf_p",
+    "rva": "0x481ff0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 111,
+    "name": "_vswprintf_p_l",
+    "rva": "0x482040",
+    "forwarder": null
+  },
+  {
+    "ordinal": 112,
+    "name": "_vswprintf_s_l",
+    "rva": "0x482090",
+    "forwarder": null
+  },
+  {
+    "ordinal": 113,
+    "name": "_vswscanf_l",
+    "rva": "0x4820e0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 114,
+    "name": "_vswscanf_s_l",
+    "rva": "0x482130",
+    "forwarder": null
+  },
+  {
+    "ordinal": 115,
+    "name": "_vwprintf_l",
+    "rva": "0x482180",
+    "forwarder": null
+  },
+  {
+    "ordinal": 116,
+    "name": "_vwprintf_p",
+    "rva": "0x4821d0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 117,
+    "name": "_vwprintf_p_l",
+    "rva": "0x482220",
+    "forwarder": null
+  },
+  {
+    "ordinal": 118,
+    "name": "_vwprintf_s_l",
+    "rva": "0x482270",
+    "forwarder": null
+  },
+  {
+    "ordinal": 119,
+    "name": "_vwscanf_l",
+    "rva": "0x4822c0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 120,
+    "name": "_vwscanf_s_l",
+    "rva": "0x482300",
+    "forwarder": null
+  },
+  {
+    "ordinal": 121,
+    "name": "_wprintf_l",
+    "rva": "0x482350",
+    "forwarder": null
+  },
+  {
+    "ordinal": 122,
+    "name": "_wprintf_p",
+    "rva": "0x4823b0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 123,
+    "name": "_wprintf_p_l",
+    "rva": "0x482410",
+    "forwarder": null
+  },
+  {
+    "ordinal": 124,
+    "name": "_wprintf_s_l",
+    "rva": "0x482470",
+    "forwarder": null
+  },
+  {
+    "ordinal": 125,
+    "name": "_wscanf_l",
+    "rva": "0x4824d0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 126,
+    "name": "_wscanf_s_l",
+    "rva": "0x482520",
+    "forwarder": null
+  },
+  {
+    "ordinal": 127,
+    "name": "fprintf",
+    "rva": "0x2b2160",
+    "forwarder": null
+  },
+  {
+    "ordinal": 128,
+    "name": "fprintf_s",
+    "rva": "0x4826d0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 129,
+    "name": "fscanf",
+    "rva": "0x482720",
+    "forwarder": null
+  },
+  {
+    "ordinal": 130,
+    "name": "fscanf_s",
+    "rva": "0x482770",
+    "forwarder": null
+  },
+  {
+    "ordinal": 131,
+    "name": "fwprintf",
+    "rva": "0x4827c0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 132,
+    "name": "fwprintf_s",
+    "rva": "0x482810",
+    "forwarder": null
+  },
+  {
+    "ordinal": 133,
+    "name": "fwscanf",
+    "rva": "0x482860",
+    "forwarder": null
+  },
+  {
+    "ordinal": 134,
+    "name": "fwscanf_s",
+    "rva": "0x4828b0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 135,
+    "name": "printf",
+    "rva": "0x3d6220",
+    "forwarder": null
+  },
+  {
+    "ordinal": 136,
+    "name": "printf_s",
+    "rva": "0x483030",
+    "forwarder": null
+  },
+  {
+    "ordinal": 137,
+    "name": "scanf",
+    "rva": "0x483120",
+    "forwarder": null
+  },
+  {
+    "ordinal": 138,
+    "name": "scanf_s",
+    "rva": "0x483170",
+    "forwarder": null
+  },
+  {
+    "ordinal": 139,
+    "name": "snprintf",
+    "rva": "0x136b0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 140,
+    "name": "sprintf",
+    "rva": "0x4831d0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 141,
+    "name": "sprintf_s",
+    "rva": "0x9c9f0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 142,
+    "name": "sscanf",
+    "rva": "0x13760",
+    "forwarder": null
+  },
+  {
+    "ordinal": 143,
+    "name": "sscanf_s",
+    "rva": "0x97040",
+    "forwarder": null
+  },
+  {
+    "ordinal": 144,
+    "name": "swprintf",
+    "rva": "0x4810f0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 145,
+    "name": "swprintf_s",
+    "rva": "0x483230",
+    "forwarder": null
+  },
+  {
+    "ordinal": 146,
+    "name": "swscanf",
+    "rva": "0x483290",
+    "forwarder": null
+  },
+  {
+    "ordinal": 147,
+    "name": "swscanf_s",
+    "rva": "0x4832f0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 148,
+    "name": "vfprintf",
+    "rva": "0x483350",
+    "forwarder": null
+  },
+  {
+    "ordinal": 149,
+    "name": "vfprintf_s",
+    "rva": "0x4833a0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 150,
+    "name": "vfscanf",
+    "rva": "0x4833f0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 151,
+    "name": "vfscanf_s",
+    "rva": "0x483440",
+    "forwarder": null
+  },
+  {
+    "ordinal": 152,
+    "name": "vfwprintf",
+    "rva": "0x483490",
+    "forwarder": null
+  },
+  {
+    "ordinal": 153,
+    "name": "vfwprintf_s",
+    "rva": "0x4834e0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 154,
+    "name": "vfwscanf",
+    "rva": "0x483530",
+    "forwarder": null
+  },
+  {
+    "ordinal": 155,
+    "name": "vfwscanf_s",
+    "rva": "0x483580",
+    "forwarder": null
+  },
+  {
+    "ordinal": 156,
+    "name": "vprintf",
+    "rva": "0x4835d0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 157,
+    "name": "vprintf_s",
+    "rva": "0x483620",
+    "forwarder": null
+  },
+  {
+    "ordinal": 158,
+    "name": "vscanf",
+    "rva": "0x483670",
+    "forwarder": null
+  },
+  {
+    "ordinal": 159,
+    "name": "vscanf_s",
+    "rva": "0x4836c0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 160,
+    "name": "vsnprintf",
+    "rva": "0x13660",
+    "forwarder": null
+  },
+  {
+    "ordinal": 161,
+    "name": "vsnprintf_s",
+    "rva": "0x481b30",
+    "forwarder": null
+  },
+  {
+    "ordinal": 162,
+    "name": "vsprintf",
+    "rva": "0x483710",
+    "forwarder": null
+  },
+  {
+    "ordinal": 163,
+    "name": "vsprintf_s",
+    "rva": "0x483770",
+    "forwarder": null
+  },
+  {
+    "ordinal": 164,
+    "name": "vsscanf",
+    "rva": "0x4837c0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 165,
+    "name": "vsscanf_s",
+    "rva": "0x96fe0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 166,
+    "name": "vswprintf",
+    "rva": "0x481f50",
+    "forwarder": null
+  },
+  {
+    "ordinal": 167,
+    "name": "vswprintf_s",
+    "rva": "0x483810",
+    "forwarder": null
+  },
+  {
+    "ordinal": 168,
+    "name": "vswscanf",
+    "rva": "0x483860",
+    "forwarder": null
+  },
+  {
+    "ordinal": 169,
+    "name": "vswscanf_s",
+    "rva": "0x4838b0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 170,
+    "name": "vwprintf",
+    "rva": "0x483910",
+    "forwarder": null
+  },
+  {
+    "ordinal": 171,
+    "name": "vwprintf_s",
+    "rva": "0x483960",
+    "forwarder": null
+  },
+  {
+    "ordinal": 172,
+    "name": "vwscanf",
+    "rva": "0x4839b0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 173,
+    "name": "vwscanf_s",
+    "rva": "0x483a00",
+    "forwarder": null
+  },
+  {
+    "ordinal": 174,
+    "name": "wprintf",
+    "rva": "0x483a50",
+    "forwarder": null
+  },
+  {
+    "ordinal": 175,
+    "name": "wprintf_s",
+    "rva": "0x483ab0",
+    "forwarder": null
+  },
+  {
+    "ordinal": 176,
+    "name": "wscanf",
+    "rva": "0x483b10",
+    "forwarder": null
+  },
+  {
+    "ordinal": 177,
+    "name": "wscanf_s",
+    "rva": "0x483b60",
+    "forwarder": null
+  },
+  {
+    "ordinal": 178,
+    "name": "NLUpdateProfile",
+    "rva": "0x1c69130",
+    "forwarder": null
+  }
+]

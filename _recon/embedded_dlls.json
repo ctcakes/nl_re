@@ -1,0 +1,415 @@
+[
+  {
+    "group": "embedded_pe_cfx",
+    "file": "embedded_000000.dll",
+    "size": 12288,
+    "dlls": [],
+    "ident": [
+      "USATAUH"
+    ]
+  },
+  {
+    "group": "embedded_pe_cfx",
+    "file": "embedded_104000.dll",
+    "size": 19968,
+    "dlls": [],
+    "ident": [
+      "USATAUH",
+      "USVATAWH",
+      "UWATAVAWH"
+    ]
+  },
+  {
+    "group": "embedded_pe_cfx",
+    "file": "embedded_13E000.dll",
+    "size": 5632,
+    "dlls": [],
+    "ident": []
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_000000.dll",
+    "size": 76288,
+    "dlls": [
+      "bcrypt.dll",
+      "extensions-nle.payload.dll",
+      "kernel32.dll",
+      "rendersystemdx11.dll",
+      "user32.dll"
+    ],
+    "ident": [
+      "USVWATAUAVAWH",
+      "SWAVAWH",
+      "UATAUAWH",
+      "UVWATAUAVAWH",
+      "UWATAVAWH",
+      "UWATAVH",
+      "NLNLEV1",
+      "SUWATAWH",
+      "WATAUAVAWH",
+      "fffffff",
+      "ffffff",
+      "vKfffff",
+      "EXTENSIONS",
+      "Extensions"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_14C000.dll",
+    "size": 56832,
+    "dlls": [],
+    "ident": [
+      "UATAUAVAWH",
+      "Qm_InputDependencies",
+      "m_RelativeFilename",
+      "m_SearchPath",
+      "m_bOptional",
+      "QIsGamm",
+      "BAddiN",
+      "ParameterN",
+      "___OverrideD",
+      "BinaryBlobArg",
+      "ngerprint",
+      "pDefault",
+      "kpecial",
+      "m_CompilerIdentifier"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_1CA000.dll",
+    "size": 22528,
+    "dlls": [
+      "client.dll"
+    ],
+    "ident": [
+      "m_pWeaponServices",
+      "C_BasePlayerPawn",
+      "m_hActiveWeapon",
+      "CPlayer_WeaponServices",
+      "m_iHealth",
+      "C_BaseEntity",
+      "m_iClip1",
+      "C_BasePlayerWeapon",
+      "m_nNextPrimaryAttackTick",
+      "m_flNextPrimaryAttackTickRatio",
+      "m_flWatTickOffset",
+      "C_CSWeaponBase",
+      "m_nSubclassID",
+      "m_flCycleTime"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_20F000.dll",
+    "size": 59392,
+    "dlls": [],
+    "ident": [
+      "UATAUAVAWH",
+      "UVWATAUAVAWH",
+      "Qm_InputDependencies",
+      "m_RelativeFilename",
+      "m_SearchPath",
+      "m_bOptional",
+      "QIsGamm",
+      "BAddiN",
+      "ParameterN",
+      "___OverrideD",
+      "BinaryBlobArg",
+      "ngerprint",
+      "pDefault",
+      "kpecial"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_2DD000.dll",
+    "size": 13824,
+    "dlls": [],
+    "ident": [
+      "UVWAVH",
+      "UWATAVAWH"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_351000.dll",
+    "size": 16896,
+    "dlls": [],
+    "ident": [
+      "UVWAVH",
+      "SATAUH",
+      "SWATAUH",
+      "UWATAVAWH"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_38E000.dll",
+    "size": 58880,
+    "dlls": [],
+    "ident": [
+      "WAVAWH",
+      "UATAUAVAWH",
+      "Qm_InputDependencies",
+      "m_RelativeFilename",
+      "m_SearchPath",
+      "m_bOptional",
+      "QIsGamm",
+      "BAddiN",
+      "ParameterN",
+      "___OverrideD",
+      "BinaryBlobArg",
+      "ngerprint",
+      "pDefault",
+      "kpecial"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_40F000.dll",
+    "size": 58880,
+    "dlls": [],
+    "ident": [
+      "SATAWH",
+      "UATAUAVAWH",
+      "Qm_InputDependencies",
+      "m_RelativeFilename",
+      "m_SearchPath",
+      "m_bOptional",
+      "QIsGamm",
+      "BAddiN",
+      "ParameterN",
+      "___OverrideD",
+      "BinaryBlobArg",
+      "ngerprint",
+      "pDefault",
+      "kpecial"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_490000.dll",
+    "size": 27136,
+    "dlls": [],
+    "ident": []
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_541000.dll",
+    "size": 18944,
+    "dlls": [
+      "kernel32.dll",
+      "shell32.dll"
+    ],
+    "ident": [
+      "EXTENSIONS",
+      "Extensions",
+      "sidebar_extensions_native_puzzle_aligned",
+      "ShellExecuteW",
+      "LoadLibraryW"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_57E000.dll",
+    "size": 21504,
+    "dlls": [],
+    "ident": [
+      "UATAWH"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_5BC000.dll",
+    "size": 26624,
+    "dlls": [],
+    "ident": [
+      "EXTENSIONS",
+      "Extensions"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_5FB000.dll",
+    "size": 30720,
+    "dlls": [
+      "kernel32.dll",
+      "shell32.dll"
+    ],
+    "ident": [
+      "EXTENSIONS",
+      "Extensions",
+      "sidebar_extensions_native_puzzle_aligned",
+      "ShellExecuteW",
+      "LoadLibraryW",
+      "CopyFileW",
+      "GetLastError",
+      "DeleteFileW",
+      "GetFileAttributesW",
+      "SetFileAttributesW",
+      "CreateFileW",
+      "ReadFile",
+      "WriteFile",
+      "CloseHandle"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_63C000.dll",
+    "size": 37376,
+    "dlls": [
+      "SDL3.dll",
+      "kernel32.dll",
+      "shell32.dll"
+    ],
+    "ident": [
+      "USVWAWH",
+      "USVWAVH",
+      "UVWATAUAVAWH",
+      "EXTENSIONS",
+      "Extensions",
+      "sidebar_extensions_native_puzzle_aligned",
+      "ShellExecuteW",
+      "LoadLibraryW",
+      "CopyFileW",
+      "GetLastError",
+      "DeleteFileW",
+      "GetFileAttributesW",
+      "SetFileAttributesW",
+      "CreateFileW"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_6D0000.dll",
+    "size": 53248,
+    "dlls": [
+      "bcrypt.dll",
+      "kernel32.dll",
+      "shell32.dll"
+    ],
+    "ident": [
+      "USVWAWH",
+      "USVWAVH",
+      "USVWATAUAVAWH",
+      "UATAVH",
+      "VATAVH",
+      "UVWATAUAVAWH",
+      "USVWATAVAWH",
+      "NIGHT01",
+      "EXTENSIONS",
+      "Extensions",
+      "sidebar_extensions_native_puzzle_aligned",
+      "ShellExecuteW",
+      "LoadLibraryW",
+      "CopyFileW"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_716000.dll",
+    "size": 79360,
+    "dlls": [
+      "SDL3.dll",
+      "bcrypt.dll",
+      "crypt32.dll",
+      "kernel32.dll",
+      "shell32.dll",
+      "winhttp.dll"
+    ],
+    "ident": [
+      "UVWAVAWH",
+      "UVWATAUAVAWH",
+      "Cmmarkf",
+      "TLpC84",
+      "USVWAWH",
+      "USVWAVH",
+      "USVWATAUAVAWH",
+      "NLMKT02",
+      "USVWATAVAWH",
+      "NIGHT01",
+      "EXTENSIONS",
+      "Extensions",
+      "sidebar_extensions_native_puzzle_aligned",
+      "ShellExecuteW"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_80D000.dll",
+    "size": 6656,
+    "dlls": [],
+    "ident": []
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_A65000.dll",
+    "size": 4608,
+    "dlls": [],
+    "ident": []
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_B8E000.dll",
+    "size": 5120,
+    "dlls": [],
+    "ident": [
+      "WATAUAVAWH"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_BCA000.dll",
+    "size": 11264,
+    "dlls": [],
+    "ident": [
+      "UVWATAUAVAWH"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_C42000.dll",
+    "size": 4608,
+    "dlls": [],
+    "ident": []
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_C7D000.dll",
+    "size": 4608,
+    "dlls": [],
+    "ident": [
+      "VATAUAWH"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_CB9000.dll",
+    "size": 4608,
+    "dlls": [],
+    "ident": [
+      "VATAUAWH"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_CF5000.dll",
+    "size": 11264,
+    "dlls": [],
+    "ident": [
+      "UVWATAUAVAWH"
+    ]
+  },
+  {
+    "group": "embedded_pe_refmenu",
+    "file": "embedded_DE1000.dll",
+    "size": 11776,
+    "dlls": [],
+    "ident": [
+      "UVWATAUAVAWH",
+      "UVWATH"
+    ]
+  }
+]

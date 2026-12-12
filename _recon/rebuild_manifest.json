@@ -1,0 +1,232 @@
+{
+  "size": 32558592,
+  "header": "payloads/_header.bin",
+  "header_len": 2048,
+  "overlay": null,
+  "overlay_off": 32558592,
+  "orig_sha256": "6910478d289feb5c82fb545c6cfc49f485f80b73aab6d613891c081ec514b188",
+  "sections": [
+    {
+      "name": ".text",
+      "raddr": 2048,
+      "rsize": 5674496,
+      "payload": "payloads/text.bin"
+    },
+    {
+      "name": ".rdata",
+      "raddr": 5676544,
+      "rsize": 3857920,
+      "payload": "payloads/rdata.bin"
+    },
+    {
+      "name": ".data",
+      "raddr": 9534464,
+      "rsize": 3693568,
+      "payload": "payloads/data.bin"
+    },
+    {
+      "name": ".pdata",
+      "raddr": 13228032,
+      "rsize": 203776,
+      "payload": "payloads/pdata.bin"
+    },
+    {
+      "name": ".fptable",
+      "raddr": 13431808,
+      "rsize": 512,
+      "payload": "payloads/fptable.bin"
+    },
+    {
+      "name": ".rsrc",
+      "raddr": 13432320,
+      "rsize": 46592,
+      "payload": "payloads/rsrc.bin"
+    },
+    {
+      "name": ".reloc",
+      "raddr": 13478912,
+      "rsize": 35328,
+      "payload": "payloads/reloc.bin"
+    },
+    {
+      "name": ".nlart",
+      "raddr": 13514240,
+      "rsize": 383488,
+      "payload": "payloads/nlart.bin"
+    },
+    {
+      "name": ".uifix",
+      "raddr": 13897728,
+      "rsize": 131072,
+      "payload": "payloads/uifix.bin"
+    },
+    {
+      "name": ".fixdata",
+      "raddr": 14028800,
+      "rsize": 4096,
+      "payload": "payloads/fixdata.bin"
+    },
+    {
+      "name": ".nlprof",
+      "raddr": 14032896,
+      "rsize": 73728,
+      "payload": "payloads/nlprof.bin"
+    },
+    {
+      "name": ".luaTxt",
+      "raddr": 14106624,
+      "rsize": 13312,
+      "payload": "payloads/luaTxt.bin"
+    },
+    {
+      "name": ".luaRod",
+      "raddr": 14119936,
+      "rsize": 3584,
+      "payload": "payloads/luaRod.bin"
+    },
+    {
+      "name": ".luaDbg",
+      "raddr": 14123520,
+      "rsize": 512,
+      "payload": "payloads/luaDbg.bin"
+    },
+    {
+      "name": ".luaDat",
+      "raddr": 0,
+      "rsize": 0,
+      "payload": null
+    },
+    {
+      "name": ".luaPdt",
+      "raddr": 14124032,
+      "rsize": 512,
+      "payload": "payloads/luaPdt.bin"
+    },
+    {
+      "name": ".nlrt",
+      "raddr": 14124544,
+      "rsize": 204288,
+      "payload": "payloads/nlrt.bin"
+    },
+    {
+      "name": ".spuTxt",
+      "raddr": 14328832,
+      "rsize": 1536,
+      "payload": "payloads/spuTxt.bin"
+    },
+    {
+      "name": ".spuRod",
+      "raddr": 14330368,
+      "rsize": 145408,
+      "payload": "payloads/spuRod.bin"
+    },
+    {
+      "name": ".spuDbg",
+      "raddr": 14475776,
+      "rsize": 512,
+      "payload": "payloads/spuDbg.bin"
+    },
+    {
+      "name": ".spuPdt",
+      "raddr": 14476288,
+      "rsize": 512,
+      "payload": "payloads/spuPdt.bin"
+    },
+    {
+      "name": ".rt5Txt",
+      "raddr": 14476800,
+      "rsize": 5120,
+      "payload": "payloads/rt5Txt.bin"
+    },
+    {
+      "name": ".rt5Rod",
+      "raddr": 14481920,
+      "rsize": 146432,
+      "payload": "payloads/rt5Rod.bin"
+    },
+    {
+      "name": ".rt5Dbg",
+      "raddr": 14628352,
+      "rsize": 512,
+      "payload": "payloads/rt5Dbg.bin"
+    },
+    {
+      "name": ".rt5Dat",
+      "raddr": 14628864,
+      "rsize": 512,
+      "payload": "payloads/rt5Dat.bin"
+    },
+    {
+      "name": ".rt5Pdt",
+      "raddr": 14629376,
+      "rsize": 512,
+      "payload": "payloads/rt5Pdt.bin"
+    },
+    {
+      "name": ".kb50",
+      "raddr": 14629888,
+      "rsize": 1024,
+      "payload": "payloads/kb50.bin"
+    },
+    {
+      "name": ".kb51",
+      "raddr": 14630912,
+      "rsize": 512,
+      "payload": "payloads/kb51.bin"
+    },
+    {
+      "name": ".kb52",
+      "raddr": 14631424,
+      "rsize": 512,
+      "payload": "payloads/kb52.bin"
+    },
+    {
+      "name": ".kb53",
+      "raddr": 0,
+      "rsize": 0,
+      "payload": null
+    },
+    {
+      "name": ".kb54",
+      "raddr": 14631936,
+      "rsize": 512,
+      "payload": "payloads/kb54.bin"
+    },
+    {
+      "name": ".helpTxt",
+      "raddr": 14632448,
+      "rsize": 36864,
+      "payload": "payloads/helpTxt.bin"
+    },
+    {
+      "name": ".helpDat",
+      "raddr": 14669312,
+      "rsize": 364544,
+      "payload": "payloads/helpDat.bin"
+    },
+    {
+      "name": ".relTxt",
+      "raddr": 15033856,
+      "rsize": 4096,
+      "payload": "payloads/relTxt.bin"
+    },
+    {
+      "name": ".relDat",
+      "raddr": 15037952,
+      "rsize": 4096,
+      "payload": "payloads/relDat.bin"
+    },
+    {
+      "name": ".cfx",
+      "raddr": 15042048,
+      "rsize": 1734656,
+      "payload": "payloads/cfx.bin"
+    },
+    {
+      "name": ".refmenu",
+      "raddr": 16776704,
+      "rsize": 15781888,
+      "payload": "payloads/refmenu.bin"
+    }
+  ]
+}

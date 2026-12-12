@@ -1,0 +1,1 @@
+local read, write = db._read, db._write db._read, db._write = nil, nil function db.save(name, value) return write(name, json.encode(value)) end function db.load(name, default) local text = read(name) if not text then return default end local value = json.decode(text) if value == nil then return default end return value end

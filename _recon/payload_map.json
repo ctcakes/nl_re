@@ -1,0 +1,298 @@
+[
+  {
+    "sec": ".text",
+    "sa": "text",
+    "size": 5674496,
+    "kind": "Embedded",
+    "sym": "nw_pl_text",
+    "path": null
+  },
+  {
+    "sec": ".rdata",
+    "sa": "rdata",
+    "size": 3857920,
+    "kind": "Embedded",
+    "sym": "nw_pl_rdata",
+    "path": null
+  },
+  {
+    "sec": ".data",
+    "sa": "data",
+    "size": 3693568,
+    "kind": "Embedded",
+    "sym": "nw_pl_data",
+    "path": null
+  },
+  {
+    "sec": ".pdata",
+    "sa": "pdata",
+    "size": 203776,
+    "kind": "Embedded",
+    "sym": "nw_pl_pdata",
+    "path": null
+  },
+  {
+    "sec": ".fptable",
+    "sa": "fptable",
+    "size": 512,
+    "kind": "Embedded",
+    "sym": "nw_pl_fptable",
+    "path": null
+  },
+  {
+    "sec": ".rsrc",
+    "sa": "rsrc",
+    "size": 46592,
+    "kind": "Embedded",
+    "sym": "nw_pl_rsrc",
+    "path": null
+  },
+  {
+    "sec": ".reloc",
+    "sa": "reloc",
+    "size": 35328,
+    "kind": "Embedded",
+    "sym": "nw_pl_reloc",
+    "path": null
+  },
+  {
+    "sec": ".nlart",
+    "sa": "nlart",
+    "size": 383488,
+    "kind": "Embedded",
+    "sym": "nw_pl_nlart",
+    "path": null
+  },
+  {
+    "sec": ".uifix",
+    "sa": "uifix",
+    "size": 131072,
+    "kind": "Embedded",
+    "sym": "nw_pl_uifix",
+    "path": null
+  },
+  {
+    "sec": ".fixdata",
+    "sa": "fixdata",
+    "size": 4096,
+    "kind": "Embedded",
+    "sym": "nw_pl_fixdata",
+    "path": null
+  },
+  {
+    "sec": ".nlprof",
+    "sa": "nlprof",
+    "size": 73728,
+    "kind": "Embedded",
+    "sym": "nw_pl_nlprof",
+    "path": null
+  },
+  {
+    "sec": ".luaTxt",
+    "sa": "luaTxt",
+    "size": 13312,
+    "kind": "Embedded",
+    "sym": "nw_pl_luaTxt",
+    "path": null
+  },
+  {
+    "sec": ".luaRod",
+    "sa": "luaRod",
+    "size": 3584,
+    "kind": "Embedded",
+    "sym": "nw_pl_luaRod",
+    "path": null
+  },
+  {
+    "sec": ".luaDbg",
+    "sa": "luaDbg",
+    "size": 512,
+    "kind": "Embedded",
+    "sym": "nw_pl_luaDbg",
+    "path": null
+  },
+  {
+    "sec": ".luaDat",
+    "sa": "luaDat",
+    "size": 0,
+    "kind": "Empty",
+    "sym": null,
+    "path": null
+  },
+  {
+    "sec": ".luaPdt",
+    "sa": "luaPdt",
+    "size": 512,
+    "kind": "Embedded",
+    "sym": "nw_pl_luaPdt",
+    "path": null
+  },
+  {
+    "sec": ".nlrt",
+    "sa": "nlrt",
+    "size": 204288,
+    "kind": "Embedded",
+    "sym": "nw_pl_nlrt",
+    "path": null
+  },
+  {
+    "sec": ".spuTxt",
+    "sa": "spuTxt",
+    "size": 1536,
+    "kind": "Embedded",
+    "sym": "nw_pl_spuTxt",
+    "path": null
+  },
+  {
+    "sec": ".spuRod",
+    "sa": "spuRod",
+    "size": 145408,
+    "kind": "Embedded",
+    "sym": "nw_pl_spuRod",
+    "path": null
+  },
+  {
+    "sec": ".spuDbg",
+    "sa": "spuDbg",
+    "size": 512,
+    "kind": "Embedded",
+    "sym": "nw_pl_spuDbg",
+    "path": null
+  },
+  {
+    "sec": ".spuPdt",
+    "sa": "spuPdt",
+    "size": 512,
+    "kind": "Embedded",
+    "sym": "nw_pl_spuPdt",
+    "path": null
+  },
+  {
+    "sec": ".rt5Txt",
+    "sa": "rt5Txt",
+    "size": 5120,
+    "kind": "Embedded",
+    "sym": "nw_pl_rt5Txt",
+    "path": null
+  },
+  {
+    "sec": ".rt5Rod",
+    "sa": "rt5Rod",
+    "size": 146432,
+    "kind": "Embedded",
+    "sym": "nw_pl_rt5Rod",
+    "path": null
+  },
+  {
+    "sec": ".rt5Dbg",
+    "sa": "rt5Dbg",
+    "size": 512,
+    "kind": "Embedded",
+    "sym": "nw_pl_rt5Dbg",
+    "path": null
+  },
+  {
+    "sec": ".rt5Dat",
+    "sa": "rt5Dat",
+    "size": 512,
+    "kind": "Embedded",
+    "sym": "nw_pl_rt5Dat",
+    "path": null
+  },
+  {
+    "sec": ".rt5Pdt",
+    "sa": "rt5Pdt",
+    "size": 512,
+    "kind": "Embedded",
+    "sym": "nw_pl_rt5Pdt",
+    "path": null
+  },
+  {
+    "sec": ".kb50",
+    "sa": "kb50",
+    "size": 1024,
+    "kind": "Embedded",
+    "sym": "nw_pl_kb50",
+    "path": null
+  },
+  {
+    "sec": ".kb51",
+    "sa": "kb51",
+    "size": 512,
+    "kind": "Embedded",
+    "sym": "nw_pl_kb51",
+    "path": null
+  },
+  {
+    "sec": ".kb52",
+    "sa": "kb52",
+    "size": 512,
+    "kind": "Embedded",
+    "sym": "nw_pl_kb52",
+    "path": null
+  },
+  {
+    "sec": ".kb53",
+    "sa": "kb53",
+    "size": 0,
+    "kind": "Empty",
+    "sym": null,
+    "path": null
+  },
+  {
+    "sec": ".kb54",
+    "sa": "kb54",
+    "size": 512,
+    "kind": "Embedded",
+    "sym": "nw_pl_kb54",
+    "path": null
+  },
+  {
+    "sec": ".helpTxt",
+    "sa": "helpTxt",
+    "size": 36864,
+    "kind": "Embedded",
+    "sym": "nw_pl_helpTxt",
+    "path": null
+  },
+  {
+    "sec": ".helpDat",
+    "sa": "helpDat",
+    "size": 364544,
+    "kind": "Embedded",
+    "sym": "nw_pl_helpDat",
+    "path": null
+  },
+  {
+    "sec": ".relTxt",
+    "sa": "relTxt",
+    "size": 4096,
+    "kind": "Embedded",
+    "sym": "nw_pl_relTxt",
+    "path": null
+  },
+  {
+    "sec": ".relDat",
+    "sa": "relDat",
+    "size": 4096,
+    "kind": "Embedded",
+    "sym": "nw_pl_relDat",
+    "path": null
+  },
+  {
+    "sec": ".cfx",
+    "sa": "cfx",
+    "size": 1734656,
+    "kind": "Embedded",
+    "sym": "nw_pl_cfx",
+    "path": null
+  },
+  {
+    "sec": ".refmenu",
+    "sa": "refmenu",
+    "size": 15781888,
+    "kind": "External",
+    "sym": null,
+    "path": "payloads/refmenu.bin"
+  }
+]

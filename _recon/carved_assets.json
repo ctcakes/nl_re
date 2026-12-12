@@ -1,0 +1,62 @@
+[
+  {
+    "kind": "png",
+    "off": "0xdaaa90",
+    "size": 415
+  },
+  {
+    "kind": "png",
+    "off": "0xdcfa90",
+    "size": 415
+  },
+  {
+    "kind": "jpg",
+    "off": "0x1963bd",
+    "size": 938626
+  },
+  {
+    "kind": "jpg",
+    "off": "0x2d6373",
+    "size": 145677
+  },
+  {
+    "kind": "jpg",
+    "off": "0x6f7da0",
+    "size": 6576
+  },
+  {
+    "kind": "jpg",
+    "off": "0x7b1509",
+    "size": 94780
+  },
+  {
+    "kind": "jpg",
+    "off": "0x80ebfb",
+    "size": 43401
+  },
+  {
+    "kind": "jpg",
+    "off": "0x82e20c",
+    "size": 51770
+  },
+  {
+    "kind": "jpg",
+    "off": "0x83e978",
+    "size": 358915
+  },
+  {
+    "kind": "jpg",
+    "off": "0xd63000",
+    "size": 6576
+  },
+  {
+    "kind": "jpg",
+    "off": "0x1088e50",
+    "size": 29471
+  },
+  {
+    "kind": "font",
+    "off": "0x783180",
+    "size": 43976
+  }
+]

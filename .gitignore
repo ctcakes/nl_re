@@ -1,0 +1,7 @@
+/build/
+/build_cmake/
+/_ghidra/
+*.obj
+*.exp
+*.ilk
+*.user

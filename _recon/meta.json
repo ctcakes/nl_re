@@ -1,0 +1,238 @@
+{
+  "file": "D:\\Desktop\\cs\\test.dll",
+  "size": 32558592,
+  "machine": "0x8664",
+  "is64": true,
+  "magic": "0x20b",
+  "entry_rva": "0x19e0110",
+  "image_base": "0x180000000",
+  "timestamp": 1792906506,
+  "num_sections": 37,
+  "data_dirs": {
+    "Export": {
+      "rva": "0x11fe000",
+      "size": 3901
+    },
+    "Import": {
+      "rva": "0x917044",
+      "size": 220
+    },
+    "Resource": {
+      "rva": "0x114a000",
+      "size": 46112
+    },
+    "Exception": {
+      "rva": "0x2420000",
+      "size": 224904
+    },
+    "Reloc": {
+      "rva": "0x1bdc000",
+      "size": 34956
+    },
+    "Debug": {
+      "rva": "0x8aeab0",
+      "size": 112
+    },
+    "TLS": {
+      "rva": "0x8aec80",
+      "size": 40
+    },
+    "LoadConfig": {
+      "rva": "0x8ae970",
+      "size": 320
+    },
+    "IAT": {
+      "rva": "0x56b000",
+      "size": 2112
+    }
+  },
+  "pdb": [
+    {
+      "guid": "0357A8B2-6B68-40AA-B618-7F6092A24AA5",
+      "age": 30,
+      "path": "E:\\Projects\\neverwin-v2\\bin\\x64\\Release\\neverwin.pdb"
+    }
+  ],
+  "rich": {
+    "key": "0xa6323cd7",
+    "entries": [
+      {
+        "prodid": 261,
+        "build": 33145,
+        "count": 194
+      },
+      {
+        "prodid": 259,
+        "build": 33145,
+        "count": 35
+      },
+      {
+        "prodid": 147,
+        "build": 30729,
+        "count": 2
+      },
+      {
+        "prodid": 260,
+        "build": 35721,
+        "count": 16
+      },
+      {
+        "prodid": 259,
+        "build": 35721,
+        "count": 12
+      },
+      {
+        "prodid": 261,
+        "build": 35721,
+        "count": 99
+      },
+      {
+        "prodid": 260,
+        "build": 33145,
+        "count": 85
+      },
+      {
+        "prodid": 0,
+        "build": 0,
+        "count": 1
+      },
+      {
+        "prodid": 260,
+        "build": 36260,
+        "count": 61
+      },
+      {
+        "prodid": 257,
+        "build": 33145,
+        "count": 23
+      },
+      {
+        "prodid": 1,
+        "build": 0,
+        "count": 285
+      },
+      {
+        "prodid": 265,
+        "build": 36256,
+        "count": 215
+      },
+      {
+        "prodid": 256,
+        "build": 36256,
+        "count": 1
+      },
+      {
+        "prodid": 255,
+        "build": 36256,
+        "count": 1
+      },
+      {
+        "prodid": 151,
+        "build": 0,
+        "count": 1
+      },
+      {
+        "prodid": 258,
+        "build": 36256,
+        "count": 1
+      }
+    ]
+  },
+  "lua_chunks": [],
+  "num_exports": 178,
+  "num_imports": {
+    "d3d11.dll": 1,
+    "USER32.dll": 45,
+    "KERNEL32.dll": 181,
+    "GDI32.dll": 1,
+    "ADVAPI32.dll": 4,
+    "SHELL32.dll": 3,
+    "ole32.dll": 3,
+    "WINHTTP.dll": 11,
+    "IMM32.dll": 4,
+    "D3DCOMPILER_47.dll": 1
+  },
+  "modules": {
+    "text": [
+      ".text"
+    ],
+    "rdata": [
+      ".rdata"
+    ],
+    "data": [
+      ".data"
+    ],
+    "pdata": [
+      ".pdata"
+    ],
+    "fptable": [
+      ".fptable"
+    ],
+    "rsrc": [
+      ".rsrc"
+    ],
+    "reloc": [
+      ".reloc"
+    ],
+    "nl": [
+      ".nlart",
+      ".nlprof",
+      ".nlrt"
+    ],
+    "uifix": [
+      ".uifix",
+      ".fixdata"
+    ],
+    "lua": [
+      ".luaTxt",
+      ".luaRod",
+      ".luaDbg",
+      ".luaDat",
+      ".luaPdt"
+    ],
+    "spu": [
+      ".spuTxt",
+      ".spuRod",
+      ".spuDbg",
+      ".spuPdt"
+    ],
+    "rt5Txt": [
+      ".rt5Txt"
+    ],
+    "rt5Rod": [
+      ".rt5Rod"
+    ],
+    "rt5Dbg": [
+      ".rt5Dbg"
+    ],
+    "rt5Dat": [
+      ".rt5Dat"
+    ],
+    "rt5Pdt": [
+      ".rt5Pdt"
+    ],
+    "kb5": [
+      ".kb50",
+      ".kb51",
+      ".kb52",
+      ".kb53",
+      ".kb54"
+    ],
+    "help": [
+      ".helpTxt",
+      ".helpDat"
+    ],
+    "rel": [
+      ".relTxt",
+      ".relDat"
+    ],
+    "cfx": [
+      ".cfx"
+    ],
+    "refmenu": [
+      ".refmenu"
+    ]
+  },
+  "num_strings": 34662,
+  "num_urls": 5
+}
